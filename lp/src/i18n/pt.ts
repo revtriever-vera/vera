@@ -182,7 +182,7 @@ export const pt = {
         'Um Premium por conta vale para todas as pessoas dela',
       ],
     },
-    open: { name: 'Código aberto', text: 'AGPL-3.0. Você pode rodar tudo no seu servidor, com as suas chaves, sem planos.' },
+    open: { name: 'Código aberto', text: 'AGPL-3.0. Você pode rodar tudo no seu servidor, com as suas chaves, sem assinatura da Revtriever.' },
     cta: 'Criar conta',
     note: 'As telas são do protótipo, com valores de exemplo.',
   },

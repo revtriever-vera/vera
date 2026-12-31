@@ -165,7 +165,7 @@ export const en: Dict = {
         'One Premium per account covers everyone on it',
       ],
     },
-    open: { name: 'Open source', text: 'AGPL-3.0. You can run everything on your own server, with your own keys, with no plans.' },
+    open: { name: 'Open source', text: 'AGPL-3.0. You can run everything on your own server, with your own keys and no Revtriever subscription.' },
     cta: 'Create account',
     note: 'The screens come from the prototype, with sample values.',
   },
