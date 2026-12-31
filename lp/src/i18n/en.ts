@@ -38,7 +38,7 @@ export const en: Dict = {
     sub: 'Four areas, all with your own numbers.',
     items: [
       { href: '#wealth', title: 'Wealth', text: 'Each asset with its quantity, in reais or dollars, against the target portfolio.' },
-      { href: '#spending', title: 'Spending', text: 'Card and account through Open Finance, categorized, with a suggested cut per category.' },
+      { href: '#spending', title: 'Spending', text: 'Card and account via bank connection or statement import (OFX and CSV), categorized, with a suggested cut per category.' },
       { href: '#ask', title: 'Ask Vera', text: 'A question panel about using Vera and, on Premium, about your own numbers.' },
       { href: '#tracking', title: 'Tracking', text: 'Portfolio agenda, what changed in your assets and the monthly X-ray.' },
     ],
@@ -60,13 +60,13 @@ export const en: Dict = {
   spending: {
     id: 'spending',
     title: 'Spending',
-    sub: 'Card and account through Open Finance, categorized, so you can see where to cut.',
+    sub: 'Card and account, via bank connection or statement import, categorized so you can see where to cut.',
     tag: 'Spending management',
     text: 'Set how much of your income you want to save. Vera computes the shortfall and spreads the cut across the flexible categories that went furthest over your average.',
     bullets: [
       'Monthly summary and transactions with category rules.',
       'Where to cut: a suggested limit per category.',
-      'Connection through Meu Pluggy, with your own free account.',
+      'Bank connection through Open Finance or OFX and CSV statement import.',
     ],
     alt: 'Vera Where to cut screen',
     caption: 'Where to cut: R$ 2,240 per month short of the goal, spread over 6 categories. Sample data. The app is in Portuguese for now.',
@@ -126,7 +126,7 @@ export const en: Dict = {
     title: 'Security and open source',
     badge: 'Open source',
     items: [
-      { title: 'Open Finance through Pluggy', text: 'You connect with your own free Meu Pluggy account. Vera reads card and account.' },
+      { title: 'Read-only Open Finance', text: 'Authorization happens in your bank app. Vera only reads accounts and cards, or imports OFX and CSV statements.' },
       { title: 'Does not move money', text: 'Vera does not make Pix transfers or payments.' },
       { title: 'Does not recommend buying or selling', text: 'It explains, compares and shows the portfolio against the target you set.' },
       { title: 'You decide what is sent', text: 'Data goes to a language model only with your permission, and you can see the exact content.' },
@@ -143,7 +143,7 @@ export const en: Dict = {
       price: 'R$ 0',
       items: [
         'Portfolio, target portfolio and Where to invest',
-        'Spending and Where to cut',
+        'Spending (OFX and CSV statements) and Where to cut',
         'Fixed income with real yield',
         'Several people on one account',
         'Import of the B3 report and crypto CSV',
@@ -173,11 +173,11 @@ export const en: Dict = {
     id: 'faq',
     title: 'Frequently asked questions',
     items: [
-      { q: 'Is it really free?', a: 'The Free plan is complete: portfolio, target portfolio, spending, fixed income and the B3 report import. Premium costs R$ 14.90 per month and adds written summaries, Ask Vera with your numbers, WhatsApp and import from PDF and screenshots. Nothing that is free becomes paid.' },
-      { q: 'Is it safe?', a: 'Vera does not move money: no Pix, no payments. Bank connection uses Open Finance through Pluggy, with your own account. The code is open (AGPL-3.0) and can be audited.' },
+      { q: 'Is it really free?', a: 'The Free plan is complete: portfolio, target portfolio, spending via statement import, fixed income and the B3 report import. Premium costs R$ 14.90 per month and adds written summaries, Ask Vera with your numbers, WhatsApp and import from PDF and screenshots. Nothing that is free becomes paid.' },
+      { q: 'Is it safe?', a: 'Vera does not move money: no Pix, no payments. Bank connection uses Open Finance, with authorization directly in your bank app and read-only access. The code is open (AGPL-3.0) and can be audited.' },
       { q: 'Does Vera recommend buying or selling assets?', a: 'No. It explains, compares and shows the portfolio against the target you set. The decision is always yours.' },
-      { q: 'Where does the data come from?', a: 'From the assets you register or import (B3 report, crypto CSV, brokerage note), from market prices and, for spending, from Open Finance through Meu Pluggy.' },
-      { q: 'Can I run it on my own server?', a: 'Yes. Vera is AGPL-3.0 and runs with Docker Compose, with your own keys and no billing. Whoever hosts it is the data controller.' },
+      { q: 'Where does the data come from?', a: 'From the assets you register or import (B3 report, crypto CSV, brokerage note), from market prices and, for spending, from Open Finance bank connection or OFX and CSV statements.' },
+      { q: 'Can I run it on my own server?', a: 'Yes. Vera is AGPL-3.0 and runs with Docker Compose, with your own keys and no Revtriever subscription. Whoever hosts it is the data controller.' },
       { q: 'Does my data go to a language model?', a: 'Only if you allow it. Before anything is sent, "See what is sent" shows the exact content. If you turn it off, nothing more is sent and the rest of Vera works the same.' },
       { q: 'Does Vera work in English?', a: 'This page has an English version. The app is in Portuguese for now.' },
     ],
