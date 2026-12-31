@@ -20,8 +20,9 @@ x-api: &api
     SECRET_SEALER_ALLOW_LOCAL_IN_PROD: 'true'
     SMTP_HOST: ${SMTP_HOST:-mailpit}
     SMTP_PORT: ${SMTP_PORT:-1025}
-    # Cobrança e Pluggy ficam desligados: fora do ambiente local o motor de cobrança só liga com REVTRIEVER_API_KEY e
-    # REVTRIEVER_PLAN_ID, e o Pluggy só com credencial; sem elas as rotas respondem "provider_disabled".
+    # Cobrança e conexão bancária ficam desligados: fora do ambiente local o motor de cobrança só liga com
+    # REVTRIEVER_API_KEY e REVTRIEVER_PLAN_ID, e a Malvo só com MALVO_DRIVER=live e as chaves no .env;
+    # sem elas a sincronização responde "provider_disabled" e a importação de extrato segue disponível.
   depends_on: &api-deps
     postgres:
       condition: service_healthy

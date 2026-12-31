@@ -50,8 +50,9 @@ Registro das decisões tomadas na fase de design, com o motivo de cada uma. Deci
 
 | Decisão | Motivo |
 | --- | --- |
-| Open Finance via Meu Pluggy com credencial do usuário, hospedagem nossa | Acesso comercial custa milhares de reais por mês; com a conta gratuita de cada pessoa, o custo para nós é zero. |
-| Importação OFX/CSV como alternativa | Funciona com qualquer banco e é plano B se o Meu Pluggy mudar. |
+| **31/12/2026, conexão bancária white-label com a Malvo (sai a Pluggy)** (revtriever-vera/vera-api#361): a Vera cria a conexão pelo servidor (`POST /items`) com telas próprias, sem widget e sem expor o fornecedor para a pessoa nem na API pública (`bank_connection`). A tela de autorização do banco mostra "Celcoin", instituição regulada que recebe os dados (limite do white label, avisado antes de sair). Na auto-hospedada, quem hospeda configura as próprias chaves da Malvo na instalação (serviço pago por ela) ou usa a importação de extrato | O Meu Pluggy exigia dois cadastros técnicos com chaves da própria pessoa, tinha uso gratuito só pessoal e ficava desligado na versão hospedada, impedindo conectar bancos. A decisão tira a Pluggy de todo o produto, inclusive da auto-hospedada. Cobrança por conexão fica fora deste épico; a importação manual (OFX/CSV) continua sem custo. |
+| ~~Open Finance via Meu Pluggy com credencial do usuário, hospedagem nossa~~ *(substituída em 31/12/2026 pela decisão acima)* | Acesso comercial custa milhares de reais por mês; com a conta gratuita de cada pessoa, o custo para nós é zero. |
+| Importação OFX/CSV como alternativa | Funciona com qualquer banco e continua como caminho manual sem conexão bancária. |
 | Classificação sem IA | Categoria do agregador + dicionário curado + regras aprendidas cobrem a maior parte; O modelo de linguagem não classifica; só escreve os resumos do Premium. |
 | Sugestão de corte determinística | É matemática: meta contra realizado, categorias flexíveis contra a média do próprio usuário. |
 | Exportar transações em planilha | Os dados são do usuário. |
