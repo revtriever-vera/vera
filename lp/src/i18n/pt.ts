@@ -46,7 +46,7 @@ export const pt = {
     sub: 'Quatro frentes, todas com os seus números.',
     items: [
       { href: '#patrimonio', title: 'Patrimônio', text: 'Cada ativo com a quantidade, em reais ou em dólar, contra a carteira-alvo.' },
-      { href: '#gastos', title: 'Gastos', text: 'Cartão e conta pelo Open Finance, categorizados, com o corte sugerido por categoria.' },
+      { href: '#gastos', title: 'Gastos', text: 'Gastos do cartão e da conta, importados do extrato e categorizados, com o corte sugerido por categoria.' },
       { href: '#vera', title: 'Perguntar à Vera', text: 'Um painel de perguntas sobre o uso da Vera e, no Premium, sobre os seus números.' },
       { href: '#acompanhamento', title: 'Acompanhamento', text: 'Agenda da carteira, o que mudou nos ativos e o Raio-X do mês.' },
     ],
@@ -68,13 +68,13 @@ export const pt = {
   spending: {
     id: 'gastos',
     title: 'Gastos',
-    sub: 'Cartão e conta pelo Open Finance, categorizados, para você ver onde cortar.',
+    sub: 'Gastos do cartão e da conta, importados do extrato e categorizados, para você ver onde cortar.',
     tag: 'Gestão de gastos',
     text: 'Defina quanto da renda quer guardar. A Vera calcula quanto falta e distribui o corte entre os gastos flexíveis que mais passaram da sua média.',
     bullets: [
       'Resumo do mês e transações com regras de categoria.',
       'Onde cortar: limite sugerido por categoria.',
-      'Conexão pelo Meu Pluggy, com a sua conta gratuita.',
+      'Importação de extrato do banco em OFX e CSV.',
     ],
     alt: 'Tela Onde cortar da Vera',
     caption: 'Onde cortar: faltam R$ 2.240 por mês para a meta, distribuídos em 6 categorias. Dados de exemplo.',
@@ -143,7 +143,7 @@ export const pt = {
     title: 'Segurança e código aberto',
     badge: 'Código aberto',
     items: [
-      { title: 'Open Finance pela Pluggy', text: 'Você conecta com a sua conta gratuita do Meu Pluggy. A Vera lê cartão e conta.' },
+      { title: 'Extrato do seu banco', text: 'Você baixa o extrato no app do banco, em OFX ou CSV, e importa na Vera.' },
       { title: 'Não move dinheiro', text: 'A Vera não faz Pix nem pagamentos.' },
       { title: 'Não recomenda compra ou venda', text: 'Ela explica, compara e mostra a carteira contra a meta que você definiu.' },
       { title: 'Você decide o que sai', text: 'O envio de dados a um modelo de linguagem só acontece com a sua permissão, e você pode ver o conteúdo exato.' },
@@ -191,9 +191,9 @@ export const pt = {
     title: 'Perguntas frequentes',
     items: [
       { q: 'É grátis mesmo?', a: 'O plano Free é completo: carteira, carteira-alvo, gastos, renda fixa e a importação do relatório da B3. O Premium custa R$ 14,90 por mês e soma resumos escritos, Perguntar à Vera com os seus números, WhatsApp e importação por PDF e print. Nada do que é grátis vira pago.' },
-      { q: 'É seguro?', a: 'A Vera não move dinheiro: não faz Pix nem pagamentos. A conexão com bancos usa o Open Finance pela Pluggy, com a sua conta. O código é aberto (AGPL-3.0) e pode ser auditado.' },
+      { q: 'É seguro?', a: 'A Vera não move dinheiro: não faz Pix nem pagamentos. Ela também não pede a senha do seu banco: você importa o extrato. O código é aberto (AGPL-3.0) e pode ser auditado.' },
       { q: 'A Vera recomenda comprar ou vender ativos?', a: 'Não. Ela explica, compara e mostra a carteira contra a meta que você definiu. A decisão é sempre sua.' },
-      { q: 'De onde vêm os dados?', a: 'Dos ativos que você cadastra ou importa (relatório da B3, CSV de cripto, nota de corretagem), das cotações e, nos gastos, do Open Finance pelo Meu Pluggy.' },
+      { q: 'De onde vêm os dados?', a: 'Dos ativos que você cadastra ou importa (relatório da B3, CSV de cripto, nota de corretagem), das cotações e, nos gastos, dos extratos que você importa.' },
       { q: 'Posso rodar no meu servidor?', a: 'Sim. A Vera é AGPL-3.0 e roda com Docker Compose, com as suas chaves e sem cobrança. Quem hospeda é o controlador dos dados.' },
       { q: 'Meus dados vão para um modelo de linguagem?', a: 'Só se você permitir. Antes do envio, "Ver o que é enviado" mostra o conteúdo exato. Desligando, nada mais é enviado e o resto da Vera funciona igual.' },
       { q: 'A Vera funciona em inglês?', a: 'Esta página tem versão em inglês. O app está em português por enquanto.' },
