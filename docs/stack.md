@@ -21,6 +21,7 @@ Todos públicos, na organização [`revtriever-vera`](https://github.com/revtrie
 - **Postgres + Kysely** (migrations e tipos gerados com `kysely-codegen`)
 - **Zod** para validação (`nestjs-zod`) e **OpenAPI** gerado a partir dos DTOs
 - **BullMQ + Redis** para filas e jobs agendados (cotações diárias, sincronização de extratos)
+- **Conexão bancária (Open Finance):** integração atrás de um port com a **Malvo** (sem widget; conexão criada pelo servidor e exposta na API pública como `bank_connection`), desligada por padrão fora do ambiente local (`MALVO_DRIVER=off`) e ativada com as chaves da instalação no `.env`
 - **pino + OpenTelemetry** para logs, traces e métricas; **PostHog** para produto
 - **Vitest + Testcontainers** (Postgres, Redis) para testes de integração
 - **AWS CDK** para infraestrutura, no mesmo formato do GetCart
@@ -58,4 +59,4 @@ Dois ambientes, como no GetCart: **dev** e **prod**. O de dev existe no código 
 
 ## Ponto de atenção: hospedagem própria
 
-O GetCart depende de serviços da AWS (SQS, SES) que não existem numa instalação doméstica. Como a Vera precisa rodar com Docker Compose para quem quiser hospedar sozinho, cada dependência de nuvem precisa de uma alternativa local ou de um adaptador atrás de um port. Filas e jobs já usam BullMQ + Redis, que roda em qualquer lugar.
+O GetCart depende de serviços da AWS (SQS, SES) que não existem numa instalação doméstica. Como a Vera precisa rodar com Docker Compose para quem quiser hospedar sozinho, cada dependência de nuvem precisa de uma alternativa local ou de um adaptador atrás de um port. Filas e jobs já usam BullMQ + Redis, que roda em qualquer lugar. A conexão bancária segue o mesmo desenho: usa as chaves da Malvo de quem hospeda (serviço pago por ela) ou fica desligada (`MALVO_DRIVER=off`), com a importação de extrato (OFX e CSV) disponível.

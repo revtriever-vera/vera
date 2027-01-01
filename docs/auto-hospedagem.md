@@ -6,6 +6,18 @@ Como a versão que você hospeda difere da hospedada pela Revtriever. A instala�
 
 Cada conta cadastra as próprias chaves na aba Integrações: modelo de linguagem (qualquer provedor compatível com a API da OpenAI, inclusive um modelo local), WhatsApp e Google. Sem a chave, a função some.
 
+## Conexão bancária
+
+A conexão bancária pelo Open Finance fica desligada por padrão (`MALVO_DRIVER=off`). Para ligar, quem hospeda contrata a própria conta na Malvo (serviço pago diretamente por quem hospeda) e configura as chaves da instalação no `.env`:
+
+- `MALVO_DRIVER=live`
+- `MALVO_CLIENT_ID`
+- `MALVO_CLIENT_SECRET`
+- `MALVO_WEBHOOK_SECRET`
+- `MALVO_WEBHOOK_BASE_URL` (opcional, para receber avisos de atualização)
+
+O retorno do banco exige HTTPS na URL pública do app (`APP_URL`). Se você preferir não contratar a Malvo, deixe `MALVO_DRIVER=off` e use a importação de extrato (OFX e CSV).
+
 ## Sem admin, sem cobrança
 
 `DEPLOYMENT_MODE=self_hosted` desliga tudo o que é da operação hospedada:

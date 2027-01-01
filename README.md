@@ -3,7 +3,7 @@
 **O retrato real do seu dinheiro.** Plataforma financeira open source, com plano gratuito completo, e dois objetivos:
 
 1. **Gestão patrimonial:** ver em segundos como os investimentos estão distribuídos (Brasil, EUA e cripto, numa moeda só), comparar com a carteira que você considera ideal e saber onde aportar.
-2. **Gestão de gastos:** receber os gastos do cartão e da conta pelo Open Finance, categorizados, e ver onde cortar para bater a meta de economia.
+2. **Gestão de gastos:** acompanhar os gastos do cartão e da conta, por conexão bancária ou importação de extrato, categorizados, e ver onde cortar para bater a meta de economia.
 
 > Status: **fase de design**. O repositório tem a análise de viabilidade, as decisões de produto e um protótipo navegável. Nada da aplicação foi implementado ainda.
 
@@ -42,7 +42,7 @@ Todos os valores são de exemplo; nada é salvo.
 
 ## Instalar com Docker Compose
 
-Roda a Vera inteira na sua máquina ou servidor: API, front-end, Postgres e Redis. Cobrança e Open Finance (Pluggy) ficam desligados; modelo de linguagem, WhatsApp e Google são opcionais e usam as chaves que cada conta cadastra na aba Integrações. Ver [auto-hospedagem](docs/auto-hospedagem.md).
+Roda a Vera inteira na sua máquina ou servidor: API, front-end, Postgres e Redis. Cobrança e conexão bancária ficam desligados por padrão (quem quiser ligar o Open Finance configura as próprias chaves da Malvo no `.env`, serviço pago por quem hospeda, ou usa a importação de extrato); modelo de linguagem, WhatsApp e Google são opcionais e usam as chaves que cada conta cadastra na aba Integrações. Ver [auto-hospedagem](docs/auto-hospedagem.md).
 
 Pré-requisitos: Docker com Compose v2 e acesso à internet no primeiro build (o código da API e do front-end é baixado dos repositórios [`vera-api`](https://github.com/revtriever-vera/vera-api) e [`vera-fe`](https://github.com/revtriever-vera/vera-fe)).
 
@@ -69,6 +69,7 @@ Tudo se configura no `.env` (o `.env.example` explica cada variável):
 - **Segredos obrigatórios:** `POSTGRES_PASSWORD`, `JWT_SECRET`, `CRYPTO_KEY_HEX` (64 caracteres hexadecimais), `SWAGGER_PASSWORD` e `QUEUES_DASHBOARD_PASSWORD`. Faça backup do `CRYPTO_KEY_HEX`: sem ele os dados cifrados não abrem mais.
 - **Endereço público:** para hospedar fora do `localhost`, ajuste `PUBLIC_API_URL`, `APP_URL` e `CORS_ORIGINS`, ponha HTTPS na frente (proxy reverso) e use `COOKIE_SECURE=true`. O front-end lê `PUBLIC_API_URL` no build, então rode `docker compose up -d --build` de novo ao mudar.
 - **E-mail:** por padrão os e-mails caem no Mailpit. Para enviar de verdade, aponte `SMTP_HOST`, `SMTP_PORT` e `MAIL_FROM_EMAIL` para o seu servidor SMTP.
+- **Conexão bancária:** desligada por padrão (`MALVO_DRIVER=off`). Para ligar, contrate a Malvo (serviço pago por quem hospeda) e preencha `MALVO_DRIVER=live`, `MALVO_CLIENT_ID`, `MALVO_CLIENT_SECRET` e `MALVO_WEBHOOK_SECRET` no `.env` (e `MALVO_WEBHOOK_BASE_URL`, se usar webhooks). Sem isso, a importação de extrato (OFX e CSV) funciona normalmente.
 - **Versões:** `VERA_API_REF` e `VERA_WEB_REF` escolhem a branch, a tag ou o commit dos dois repositórios (padrão `main`).
 
 ### Operação
@@ -84,7 +85,7 @@ As migrações do banco rodam no serviço `migrate`, antes de a API subir. A pr�
 
 ## Princípios
 
-- **Free completo.** Carteira, carteira-alvo, Onde aportar, gastos e Onde cortar não custam nada. Nenhuma fonte de dados dessas funções cobra por usuário: cotações são por ativo e ficam em cache, e o Open Finance usa a conta gratuita de cada pessoa no Meu Pluggy.
+- **Free completo.** Carteira, carteira-alvo, Onde aportar, gastos por importação de extrato e Onde cortar não custam nada. Cotações são por ativo e ficam em cache; a conexão bancária automática usa um agregador pago, com a importação de extrato (OFX e CSV) sempre disponível sem custo.
 - **Sem IA obrigatória.** Classificação de ativos e de gastos é determinística. IA e WhatsApp ficam no Premium, opcionais; na versão auto-hospedada, com as chaves de cada pessoa.
 - **Seus dados, seu controle.** Código aberto, login sem senha própria, credenciais cifradas e possibilidade de rodar tudo no seu servidor.
 
