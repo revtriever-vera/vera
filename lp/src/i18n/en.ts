@@ -66,7 +66,7 @@ export const en: Dict = {
     bullets: [
       'Monthly summary and transactions with category rules.',
       'Where to cut: a suggested limit per category.',
-      'Bank statement import in OFX and CSV.',
+      'Bank or card statement import in OFX and CSV.',
     ],
     alt: 'Vera Where to cut screen',
     caption: 'Where to cut: R$ 2,240 per month short of the goal, spread over 6 categories. Sample data. The app is in Portuguese for now.',
@@ -126,7 +126,7 @@ export const en: Dict = {
     title: 'Security and open source',
     badge: 'Open source',
     items: [
-      { title: 'Your bank statement', text: 'You download the statement from your bank app, in OFX or CSV, and import it into Vera.' },
+      { title: 'Your bank statement', text: 'You download the statement from your bank, on its website or app, in OFX or CSV, and import it into Vera.' },
       { title: 'Does not move money', text: 'Vera does not make Pix transfers or payments.' },
       { title: 'Does not recommend buying or selling', text: 'It explains, compares and shows the portfolio against the target you set.' },
       { title: 'You decide what is sent', text: 'Data goes to a language model only with your permission, and you can see the exact content.' },

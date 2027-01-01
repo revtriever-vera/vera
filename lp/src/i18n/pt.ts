@@ -74,7 +74,7 @@ export const pt = {
     bullets: [
       'Resumo do mês e transações com regras de categoria.',
       'Onde cortar: limite sugerido por categoria.',
-      'Importação de extrato do banco em OFX e CSV.',
+      'Importação de extrato ou fatura em OFX e CSV.',
     ],
     alt: 'Tela Onde cortar da Vera',
     caption: 'Onde cortar: faltam R$ 2.240 por mês para a meta, distribuídos em 6 categorias. Dados de exemplo.',
@@ -143,7 +143,7 @@ export const pt = {
     title: 'Segurança e código aberto',
     badge: 'Código aberto',
     items: [
-      { title: 'Extrato do seu banco', text: 'Você baixa o extrato no app do banco, em OFX ou CSV, e importa na Vera.' },
+      { title: 'Extrato do seu banco', text: 'Você baixa o extrato no site ou no app do banco, em OFX ou CSV, e importa na Vera.' },
       { title: 'Não move dinheiro', text: 'A Vera não faz Pix nem pagamentos.' },
       { title: 'Não recomenda compra ou venda', text: 'Ela explica, compara e mostra a carteira contra a meta que você definiu.' },
       { title: 'Você decide o que sai', text: 'O envio de dados a um modelo de linguagem só acontece com a sua permissão, e você pode ver o conteúdo exato.' },
