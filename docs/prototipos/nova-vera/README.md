@@ -8,4 +8,4 @@ Protótipo aprovado em 01/01/2027. É a referência de tela, texto e regra da no
 
 Pessoas, lançamentos, saldos e cartão de teste são inventados. Os arquivos `inventario.md`, `medidas.md` e `medidas-da-base.md`, citados nos textos, são notas de trabalho que não foram publicadas.
 
-O que foi decidido depois do protótipo está em [`docs/decisoes.md`](../../decisoes.md) e vence o que estiver diferente aqui.
+As decisões da nova Vera estão em [`docs/decisoes.md`](../../decisoes.md#nova-vera-janeiro-de-2027) e vencem o protótipo onde forem diferentes.
