@@ -70,3 +70,23 @@ Registro das decisões tomadas na fase de design, com o motivo de cada uma. Deci
 | Onboarding com duas etapas opcionais | Ativos (~5 min) e bancos (~15 min), cada uma explicando por que existe; quem pula cai em estados vazios que mostram o próximo passo. |
 | Ativos antes de bancos no onboarding | A etapa mais rápida primeiro, com resultado imediato, aumenta a chance de completar. |
 | Identidade visual: tema claro, base rosa | Diferencia de apps financeiros sóbrios e conversa com o nome feminino. |
+
+## Nova Vera (janeiro de 2027)
+
+Valem para a tela nova e, nela, vencem as decisões das outras seções e o protótipo quando houver diferença. Até a tela nova ser aberta para todos, a tela atual segue as outras seções. O PRD é o [vera-api#391](https://github.com/revtriever-vera/vera-api/issues/391).
+
+| Data | Decisão | Motivo |
+| --- | --- | --- |
+| 01/01/2027 | Só dois objetivos: quanto economizar por mês e onde investir para manter o plano de longo prazo | Componente sem motivo claro é carga cognitiva e sai. |
+| 01/01/2027 | Uma tela, dois cartões e um campo para falar com a Vera, como no [protótipo](prototipos/nova-vera/README.md) | A pessoa acha a resposta sem aprender um menu. |
+| 01/01/2027 | Saem da tela, com os dados guardados: Aprender e Raio-X, bens e dívidas, total em dólar, viver de renda, extrato por e-mail, agenda de contas a pagar e conta compartilhada | Não respondem a nenhuma das duas perguntas. |
+| 01/01/2027 | Com a permissão da pessoa, o modelo de linguagem lê arquivos e classifica o que o dicionário e as regras não reconhecem. Sem ela, o resto fica em Outros. **Reabre "Classificação sem IA"**; a conta dos cortes continua sem modelo | Está no protótipo aprovado. Gasto sem categoria esconde onde dá para cortar. |
+| 01/01/2027 | O FGC vira um aviso a partir de R$ 225 mil por grupo financeiro, somando conta, poupança, CDB, RDB, LC, LCI, LCA e LCD. O teto global de R$ 1 milhão não aparece na tela nova | Só importa a quem tem esse risco. |
+| 01/01/2027 | A cotação diária fica nos bastidores | A pessoa precisa do valor da carteira, não do preço do dia. |
+| 01/01/2027 | Logo oficial do banco sempre; sem ela, só o nome | Inicial ou desenho no lugar da logo parece falso. |
+| 01/01/2027 | Planos, preços e limites ficam como já estão no ar: Free com 500 créditos de leitura por mês, Premium com 1.000 créditos e WhatsApp | A tela nova não muda o que se vende. |
+| 02/01/2027 | Saem na virada a Google Agenda e os lembretes do WhatsApp, com o preço do Premium mantido | O WhatsApp fica com as duas perguntas e com anotar um gasto. |
+| 02/01/2027 | Sem a fatura enviada, o pagamento dela conta como gasto, "Cartão, sem detalhe", e a Vera pede a fatura | Sem isso a sobra parece maior do que é. |
+| 02/01/2027 | O modelo que treinava com os dados enviados não é mais usado. Os textos de privacidade mudam quando a exigência de não guardar e não treinar estiver em cada pedido e testada | Nenhum texto promete o que não foi provado. |
+| 02/01/2027 | A conta da sobra é provada com extratos reais cedidos pelo mantenedor, que ficam só na máquina dele; os agentes veem apenas se o mês bateu e a diferença | Extrato inventado não mostra os problemas de um banco de verdade. |
+| 02/01/2027 | Ficam fora por enquanto: conectar banco, a cobrança por banco, o aviso de 80% do limite e o e-mail de fechamento do mês | Os três primeiros esperam a conexão em produção; o último repete o que a tela mostra. |
