@@ -56,6 +56,22 @@ Registro das decisões tomadas na fase de design, com o motivo de cada uma. Deci
 | Sugestão de corte determinística | É matemática: meta contra realizado, categorias flexíveis contra a média do próprio usuário. |
 | Exportar transações em planilha | Os dados são do usuário. |
 
+## Nova Vera (janeiro de 2027)
+
+Valem para a tela nova. Até ela ser aberta para todos, a tela atual segue as decisões acima.
+
+| Decisão | Motivo |
+| --- | --- |
+| Só dois objetivos: quanto economizar por mês e onde investir para manter o plano de longo prazo | Componente sem motivo claro é carga cognitiva e sai. |
+| Uma tela, dois cartões e um campo para falar com a Vera, como no [protótipo](prototipos/nova-vera/README.md) | A pessoa acha a resposta sem aprender um menu. |
+| Saem da tela, com os dados guardados: Aprender e Raio-X, bens e dívidas, total em dólar, viver de renda, extrato por e-mail, agenda de contas a pagar e conta compartilhada | Não respondem a nenhuma das duas perguntas. |
+| Saem na virada a Google Agenda e os lembretes do WhatsApp, com o preço do Premium mantido | Idem. O WhatsApp fica com as duas perguntas e com anotar um gasto. |
+| O FGC vira um aviso para quem passou ou está perto do limite | Só importa a quem tem esse risco. |
+| A cotação diária fica nos bastidores | A pessoa precisa do valor da carteira, não do preço do dia. |
+| Sem a fatura enviada, o pagamento dela conta como gasto, "Cartão, sem detalhe", e a Vera pede a fatura | Sem isso a sobra parece maior do que é. |
+| Logo oficial do banco sempre; sem ela, só o nome | Inicial ou desenho no lugar da logo parece falso. |
+| Conectar banco, a cobrança por banco e o aviso de 80% do limite esperam a conexão ligada em produção | Não mostrar o que não funciona. |
+
 ## Plataforma
 
 | Decisão | Motivo |
